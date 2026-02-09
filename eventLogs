@@ -1,0 +1,675 @@
+2026/02/09 14:55:41 logger.go:23: Welcome to our booking App !
+2026/02/09 14:57:40 logger.go:23: Welcome to our booking App !
+2026/02/09 14:57:40 logger.go:23: Please Enter
+ 1:LOGIN 
+2:SIGNUP
+2026/02/09 14:57:40 logger.go:23: Event Generator Fired !
+2026/02/09 15:00:15 logger.go:23: Event Generator Fired !
+2026/02/09 15:00:28 logger.go:23: Please Enter your details below as per prompted
+2026/02/09 15:00:28 logger.go:23: Enter your name
+2026/02/09 15:02:45 logger.go:23: Event Generator Fired !
+2026/02/09 15:02:51 logger.go:23: SignUp Called
+2026/02/09 15:03:04 logger.go:23: User Added to DB
+2026/02/09 15:03:13 logger.go:23: EventDisplayer called
+2026/02/09 15:03:13 logger.go:23: EventDisplayer End
+2026/02/09 15:03:13 logger.go:23: Enter ID  the event you want to register for
+2026/02/09 15:19:06 logger.go:23: Enter Number of Tickets
+2026/02/09 15:19:09 logger.go:23: getEventFromDB called with id:  3
+2026/02/09 15:19:09 logger.go:23: getEventFromDB <nil> false
+2026/02/09 15:19:09 logger.go:23: Error Ocurred Event Not Found!
+2026/02/09 15:19:45 logger.go:23: EventDisplayer called
+2026/02/09 15:19:45 logger.go:23: EventDisplayer End
+2026/02/09 15:22:14 logger.go:23: Event Generator Fired !
+2026/02/09 15:24:04 logger.go:23: SignUp Called
+2026/02/09 15:24:33 logger.go:23: User Added to DB
+2026/02/09 15:24:37 logger.go:23: EventDisplayer called
+2026/02/09 15:24:37 logger.go:23: EventDisplayer End
+2026/02/09 15:25:16 logger.go:23: Event Generator Fired !
+2026/02/09 15:25:30 logger.go:23: EventDestructor Called
+2026/02/09 15:26:24 logger.go:23: Event Generator Fired !
+2026/02/09 15:26:28 logger.go:23: SignUp Called
+2026/02/09 15:26:54 logger.go:23: User Added to DB
+2026/02/09 15:30:10 logger.go:23: EventDestructor Called
+2026/02/09 15:30:47 logger.go:23: Event Generator Fired !
+2026/02/09 15:30:47 logger.go:23: EventConsumer Fired!
+2026/02/09 15:31:25 logger.go:23: SignUp Called
+2026/02/09 15:35:11 logger.go:23: EventDestructor Called
+2026/02/09 15:36:04 logger.go:23: Event Generator Fired !
+2026/02/09 15:36:04 logger.go:23: EventConsumer Fired!
+2026/02/09 15:36:57 logger.go:23: Event Generator Fired !
+2026/02/09 15:36:57 logger.go:23: EventConsumer Fired!
+2026/02/09 15:37:04 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:37:14 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:37:24 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:37:34 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:37:42 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:37:52 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:38:02 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:38:09 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:38:19 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:38:29 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:38:37 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:38:47 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:38:57 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:39:04 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:39:14 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:39:24 logger.go:23: Event with ID: 15 Added
+2026/02/09 15:39:34 logger.go:23: Event with ID: 16 Added
+2026/02/09 15:39:35 logger.go:23: SignUp Called
+2026/02/09 15:39:33 logger.go:23: EventDestructor Called
+2026/02/09 15:39:42 logger.go:23: Event with ID: 17 Added
+2026/02/09 15:39:48 logger.go:23: User Added to DB
+2026/02/09 15:39:51 logger.go:23: EventDisplayer called
+2026/02/09 15:39:51 logger.go:23: 8
+2026/02/09 15:39:51 logger.go:23: 9
+2026/02/09 15:39:51 logger.go:23: 16
+2026/02/09 15:39:51 logger.go:23: 2
+2026/02/09 15:39:51 logger.go:23: 10
+2026/02/09 15:39:51 logger.go:23: 11
+2026/02/09 15:39:51 logger.go:23: 13
+2026/02/09 15:39:51 logger.go:23: 15
+2026/02/09 15:39:51 logger.go:23: 0
+2026/02/09 15:39:51 logger.go:23: 6
+2026/02/09 15:39:51 logger.go:23: 12
+2026/02/09 15:39:51 logger.go:23: 17
+2026/02/09 15:39:51 logger.go:23: 1
+2026/02/09 15:39:51 logger.go:23: 3
+2026/02/09 15:39:51 logger.go:23: 4
+2026/02/09 15:39:51 logger.go:23: 5
+2026/02/09 15:39:51 logger.go:23: 14
+2026/02/09 15:39:51 logger.go:23: 7
+2026/02/09 15:39:51 logger.go:23: EventDisplayer End
+2026/02/09 15:39:52 logger.go:23: Event with ID: 18 Added
+2026/02/09 15:40:02 logger.go:23: Event with ID: 19 Added
+2026/02/09 15:40:09 logger.go:23: Event with ID: 20 Added
+2026/02/09 15:40:17 logger.go:23: EventDestructor Called
+2026/02/09 15:40:19 logger.go:23: Event with ID: 21 Added
+2026/02/09 15:40:29 logger.go:23: Event with ID: 22 Added
+2026/02/09 15:40:37 logger.go:23: Event with ID: 23 Added
+2026/02/09 15:40:44 logger.go:23: Event Generator Fired !
+2026/02/09 15:40:44 logger.go:23: EventConsumer Fired!
+2026/02/09 15:40:54 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:40:57 logger.go:23: SignUp Called
+2026/02/09 15:41:04 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:41:02 logger.go:23: User Added to DB
+2026/02/09 15:41:05 logger.go:23: EventDisplayer called
+2026/02/09 15:41:05 logger.go:23: EventDisplayer End
+2026/02/09 15:41:12 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:41:22 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:41:32 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:41:37 logger.go:23: Event Generator Fired !
+2026/02/09 15:41:37 logger.go:23: EventConsumer Fired!
+2026/02/09 15:41:38 logger.go:23: SignUp Called
+2026/02/09 15:41:47 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:41:54 logger.go:23: User Added to DB
+2026/02/09 15:41:57 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:41:59 logger.go:23: EventDisplayer called
+2026/02/09 15:41:59 logger.go:23: EventDisplayer End
+2026/02/09 15:42:04 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:42:14 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:42:24 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:42:35 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:42:42 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:42:52 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:43:02 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:43:09 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:43:19 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:43:29 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:43:37 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:43:47 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:43:57 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:44:04 logger.go:23: Event with ID: 15 Added
+2026/02/09 15:44:13 logger.go:23: Event Generator Fired !
+2026/02/09 15:44:13 logger.go:23: EventConsumer Fired!
+2026/02/09 15:44:17 logger.go:23: SignUp Called
+2026/02/09 15:44:23 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:44:24 logger.go:23: User Added to DB
+2026/02/09 15:44:26 logger.go:23: EventDisplayer called
+2026/02/09 15:44:26 logger.go:23: EventDisplayer End
+2026/02/09 15:44:33 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:44:40 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:44:50 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:45:00 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:45:08 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:45:18 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:45:28 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:45:35 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:45:45 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:45:55 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:46:03 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:46:13 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:46:23 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:46:33 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:46:40 logger.go:23: Event with ID: 15 Added
+2026/02/09 15:46:50 logger.go:23: Event with ID: 16 Added
+2026/02/09 15:47:00 logger.go:23: Event with ID: 17 Added
+2026/02/09 15:47:02 logger.go:23: EventDestructor Called
+2026/02/09 15:47:04 logger.go:23: Event Generator Fired !
+2026/02/09 15:47:04 logger.go:23: EventConsumer Fired!
+2026/02/09 15:47:05 logger.go:23: SignUp Called
+2026/02/09 15:47:14 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:47:17 logger.go:23: User Added to DB
+2026/02/09 15:47:20 logger.go:23: EventDisplayer called
+2026/02/09 15:47:20 logger.go:23: EventDisplayer End
+2026/02/09 15:47:24 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:47:34 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:47:39 logger.go:23: Event Generator Fired !
+2026/02/09 15:47:39 logger.go:23: EventConsumer Fired!
+2026/02/09 15:47:40 logger.go:23: SignUp Called
+2026/02/09 15:47:49 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:47:52 logger.go:23: User Added to DB
+2026/02/09 15:47:55 logger.go:23: EventDisplayer called
+2026/02/09 15:47:55 logger.go:23: EventDisplayer End
+2026/02/09 15:47:59 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:48:07 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:48:17 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:48:27 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:48:34 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:48:44 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:48:54 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:49:04 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:49:11 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:49:21 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:49:31 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:49:39 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:49:49 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:49:59 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:50:04 logger.go:23: Event Generator Fired !
+2026/02/09 15:50:04 logger.go:23: EventConsumer Fired!
+2026/02/09 15:50:05 logger.go:23: SignUp Called
+2026/02/09 15:50:14 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:50:17 logger.go:23: User Added to DB
+2026/02/09 15:50:21 logger.go:23: EventDisplayer called
+2026/02/09 15:50:21 logger.go:23: EventDisplayer End
+2026/02/09 15:50:24 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:50:34 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:50:41 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:50:46 logger.go:23: Event Generator Fired !
+2026/02/09 15:50:46 logger.go:23: EventConsumer Fired!
+2026/02/09 15:50:48 logger.go:23: SignUp Called
+2026/02/09 15:50:55 logger.go:23: User Added to DB
+2026/02/09 15:50:56 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:50:57 logger.go:23: EventDisplayer called
+2026/02/09 15:50:57 logger.go:23: EventDisplayer End
+2026/02/09 15:51:04 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:51:14 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:51:21 logger.go:23: Event Generator Fired !
+2026/02/09 15:51:21 logger.go:23: EventConsumer Fired!
+2026/02/09 15:51:23 logger.go:23: SignUp Called
+2026/02/09 15:51:31 logger.go:23: User Added to DB
+2026/02/09 15:51:31 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:51:33 logger.go:23: EventDisplayer called
+2026/02/09 15:51:33 logger.go:23: EventDisplayer End
+2026/02/09 15:51:39 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:51:39 logger.go:23: EventDisplayer called
+2026/02/09 15:51:39 logger.go:23: EventDisplayer End
+2026/02/09 15:51:44 logger.go:23: EventDisplayer called
+2026/02/09 15:51:44 logger.go:23: EventDisplayer End
+2026/02/09 15:51:49 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:51:54 logger.go:23: EventDisplayer called
+2026/02/09 15:51:54 logger.go:23: EventDisplayer End
+2026/02/09 15:51:59 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:52:05 logger.go:23: EventDisplayer called
+2026/02/09 15:52:05 logger.go:23: EventDisplayer End
+2026/02/09 15:52:06 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:52:16 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:52:26 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:52:34 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:52:44 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:52:54 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:53:02 logger.go:23: EventDisplayer called
+2026/02/09 15:53:02 logger.go:23: EventDisplayer End
+2026/02/09 15:53:04 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:53:11 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:53:19 logger.go:23: EventDisplayer called
+2026/02/09 15:53:19 logger.go:23: EventDisplayer End
+2026/02/09 15:53:19 logger.go:23: Enter ID  the event you want to register for
+2026/02/09 15:53:21 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:53:31 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:53:34 logger.go:23: EventDestructor Called
+2026/02/09 15:53:39 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:53:49 logger.go:23: Event with ID: 15 Added
+2026/02/09 15:53:59 logger.go:23: Event with ID: 16 Added
+2026/02/09 15:54:02 logger.go:23: EventDestructor Called
+2026/02/09 15:55:51 logger.go:23: Event Generator Fired !
+2026/02/09 15:55:51 logger.go:23: EventConsumer Fired!
+2026/02/09 15:55:52 logger.go:23: SignUp Called
+2026/02/09 15:56:01 logger.go:23: Event with ID: 0 Added
+2026/02/09 15:56:07 logger.go:23: User Added to DB
+2026/02/09 15:56:08 logger.go:23: Event with ID: 1 Added
+2026/02/09 15:56:16 logger.go:23: EventDisplayer called
+2026/02/09 15:56:16 logger.go:23: EventDisplayer End
+2026/02/09 15:56:18 logger.go:23: Event with ID: 2 Added
+2026/02/09 15:56:27 logger.go:23: EventDisplayer called
+2026/02/09 15:56:27 logger.go:23: EventDisplayer End
+2026/02/09 15:56:28 logger.go:23: Event with ID: 3 Added
+2026/02/09 15:56:36 logger.go:23: Event with ID: 4 Added
+2026/02/09 15:56:43 logger.go:23: EventDisplayer called
+2026/02/09 15:56:43 logger.go:23: EventDisplayer End
+2026/02/09 15:56:46 logger.go:23: Event with ID: 5 Added
+2026/02/09 15:56:49 logger.go:23: EventDisplayer called
+2026/02/09 15:56:49 logger.go:23: EventDisplayer End
+2026/02/09 15:56:56 logger.go:23: Event with ID: 6 Added
+2026/02/09 15:56:58 logger.go:23: Enter Number of Tickets
+2026/02/09 15:57:02 logger.go:23: getEventFromDB called with id:  5
+2026/02/09 15:57:02 logger.go:23: getEventFromDB &{5   0   {{} {0 0}} map[] 2m17.067212443s 0xc0001a2af0} true
+2026/02/09 15:57:02 logger.go:23: bookEvent  true
+2026/02/09 15:57:02 logger.go:23: bookEvent  false Not Enough Seats Available
+2026/02/09 15:57:02 logger.go:23: Error Ocurred Not Enough Seats Available
+2026/02/09 15:57:03 logger.go:23: Event with ID: 7 Added
+2026/02/09 15:57:13 logger.go:23: Event with ID: 8 Added
+2026/02/09 15:57:23 logger.go:23: Event with ID: 9 Added
+2026/02/09 15:57:33 logger.go:23: Event with ID: 10 Added
+2026/02/09 15:57:35 logger.go:23: You arr currently Registered for these events
+2026/02/09 15:57:35 logger.go:23: 
+Enter Id of Events
+2026/02/09 15:57:41 logger.go:23: Event with ID: 11 Added
+2026/02/09 15:57:51 logger.go:23: Event with ID: 12 Added
+2026/02/09 15:58:01 logger.go:23: Event with ID: 13 Added
+2026/02/09 15:58:08 logger.go:23: Event with ID: 14 Added
+2026/02/09 15:58:18 logger.go:23: Event with ID: 15 Added
+2026/02/09 15:58:28 logger.go:23: Event with ID: 16 Added
+2026/02/09 15:58:36 logger.go:23: Event with ID: 17 Added
+2026/02/09 15:58:46 logger.go:23: Event with ID: 18 Added
+2026/02/09 15:58:47 logger.go:23: EventDestructor Called
+2026/02/09 15:58:53 logger.go:23: EventDestructor Called
+2026/02/09 15:58:56 logger.go:23: Event with ID: 19 Added
+2026/02/09 15:59:03 logger.go:23: Event with ID: 20 Added
+2026/02/09 15:59:13 logger.go:23: Event with ID: 21 Added
+2026/02/09 16:02:48 logger.go:23: Event Generator Fired !
+2026/02/09 16:02:48 logger.go:23: EventConsumer Fired!
+2026/02/09 16:02:51 logger.go:23: SignUp Called
+2026/02/09 16:02:58 logger.go:23: Event with ID: 0 Duration: 58.478455139s Added
+2026/02/09 16:03:06 logger.go:23: Event with ID: 1 Duration: 30.085149496s Added
+2026/02/09 16:03:16 logger.go:23: Event with ID: 2 Duration: 1m43.010947973s Added
+2026/02/09 16:03:26 logger.go:23: Event with ID: 3 Duration: 2m43.698529964s Added
+2026/02/09 16:03:33 logger.go:23: Event with ID: 4 Duration: 2m44.704592009s Added
+2026/02/09 16:03:33 logger.go:23: EventDestructor Called
+2026/02/09 16:03:37 logger.go:23: User Added to DB
+2026/02/09 16:03:43 logger.go:23: Event with ID: 5 Duration: 11.914505216s Added
+2026/02/09 16:03:45 logger.go:23: EventDisplayer called
+2026/02/09 16:03:45 logger.go:23: EventDisplayer End
+2026/02/09 16:03:51 logger.go:23: EventDestructor Called
+2026/02/09 16:03:53 logger.go:23: Event with ID: 6 Duration: 2m25.201907277s Added
+2026/02/09 16:03:55 logger.go:23: EventDestructor Called
+2026/02/09 16:04:03 logger.go:23: Event with ID: 7 Duration: 1m8.129722245s Added
+2026/02/09 16:04:11 logger.go:23: Event with ID: 8 Duration: 2m58.90750774s Added
+2026/02/09 16:04:21 logger.go:23: Event with ID: 9 Duration: 29.920728657s Added
+2026/02/09 16:04:31 logger.go:23: Event with ID: 10 Duration: 44.251378606s Added
+2026/02/09 16:04:38 logger.go:23: Event with ID: 11 Duration: 22.315482198s Added
+2026/02/09 16:04:48 logger.go:23: EventDestructor Called
+2026/02/09 16:04:48 logger.go:23: Event with ID: 12 Duration: 2m7.636779794s Added
+2026/02/09 16:04:51 logger.go:23: EventDestructor Called
+2026/02/09 16:04:58 logger.go:23: Event with ID: 13 Duration: 2m13.645100079s Added
+2026/02/09 16:05:00 logger.go:23: EventDestructor Called
+2026/02/09 16:05:04 logger.go:23: EventDestructor Called
+2026/02/09 16:05:05 logger.go:23: Event with ID: 14 Duration: 50.586728212s Added
+2026/02/09 16:05:10 logger.go:23: EventDestructor Called
+2026/02/09 16:05:16 logger.go:23: Event with ID: 15 Duration: 2m18.890782578s Added
+2026/02/09 16:05:25 logger.go:23: Event with ID: 16 Duration: 58.525518695s Added
+2026/02/09 16:05:33 logger.go:23: Event with ID: 17 Duration: 2m56.374890448s Added
+2026/02/09 16:05:42 logger.go:23: EventDisplayer called
+2026/02/09 16:05:42 logger.go:23: EventDisplayer End
+2026/02/09 16:05:43 logger.go:23: Event with ID: 18 Duration: 2m58.868799379s Added
+2026/02/09 16:05:53 logger.go:23: Event with ID: 19 Duration: 1m21.453749683s Added
+2026/02/09 16:05:54 logger.go:23: EventDestructor Called
+2026/02/09 16:05:57 logger.go:23: EventDestructor Called
+2026/02/09 16:06:03 logger.go:23: Event with ID: 20 Duration: 35.632720189s Added
+2026/02/09 16:06:05 logger.go:23: EventDestructor Called
+2026/02/09 16:06:06 logger.go:23: EventDestructor Called
+2026/02/09 16:06:11 logger.go:23: Event with ID: 21 Duration: 37.301910825s Added
+2026/02/09 16:06:19 logger.go:23: EventDestructor Called
+2026/02/09 16:06:20 logger.go:23: EventDisplayer called
+2026/02/09 16:06:20 logger.go:23: EventDisplayer End
+2026/02/09 16:06:21 logger.go:23: Event with ID: 22 Duration: 53.591300624s Added
+2026/02/09 16:06:25 logger.go:23: EventDisplayer called
+2026/02/09 16:06:25 logger.go:23: EventDisplayer End
+2026/02/09 16:06:31 logger.go:23: Event with ID: 23 Duration: 50.067972668s Added
+2026/02/09 16:06:33 logger.go:23: getEventFromDB called with id:  21
+2026/02/09 16:06:33 logger.go:23: getEventFromDB &{21   10   {{} {0 0}} map[] 37.301910825s 0xc0000b0c40} true
+2026/02/09 16:06:33 logger.go:23: bookEvent  true
+2026/02/09 16:06:33 logger.go:23: bookEvent  true 
+2026/02/09 16:06:34 logger.go:23: EventDestructor Called
+2026/02/09 16:06:38 logger.go:23: Event with ID: 24 Duration: 1m22.41605389s Added
+2026/02/09 16:06:45 logger.go:23: EventDestructor Called
+2026/02/09 16:06:46 logger.go:23: EventDestructor Called
+2026/02/09 16:06:48 logger.go:23: Event with ID: 25 Duration: 56.302230836s Added
+2026/02/09 16:06:53 logger.go:23: You arr currently Registered for these events
+2026/02/09 16:06:53 logger.go:23: 
+Enter Id of Events
+2026/02/09 16:06:57 logger.go:23: EventDestructor Called
+2026/02/09 16:06:58 logger.go:23: Event with ID: 26 Duration: 2m14.039593516s Added
+2026/02/09 16:07:02 logger.go:23: EventDestructor Called
+2026/02/09 16:07:05 logger.go:23: Event with ID: 27 Duration: 1m53.735422475s Added
+2026/02/09 16:07:07 logger.go:23: EventDestructor Called
+2026/02/09 16:07:09 logger.go:23: EventDestructor Called
+2026/02/09 16:07:15 logger.go:23: Event with ID: 28 Duration: 2m35.755449374s Added
+2026/02/09 16:07:15 logger.go:23: EventDestructor Called
+2026/02/09 16:07:24 logger.go:23: EventDestructor Called
+2026/02/09 16:07:25 logger.go:23: Event with ID: 29 Duration: 7.993142945s Added
+2026/02/09 16:07:33 logger.go:23: EventDestructor Called
+2026/02/09 16:07:33 logger.go:23: Event with ID: 30 Duration: 1m58.973479992s Added
+2026/02/09 16:07:39 logger.go:23: EventDestructor Called
+2026/02/09 16:07:43 logger.go:23: Event with ID: 31 Duration: 2m34.314747941s Added
+2026/02/09 16:07:53 logger.go:23: Event with ID: 32 Duration: 2m36.145841678s Added
+2026/02/09 16:07:55 logger.go:23: EventDestructor Called
+2026/02/09 16:08:03 logger.go:23: Event with ID: 33 Duration: 1m14.453738539s Added
+2026/02/09 16:08:11 logger.go:23: Event with ID: 34 Duration: 44.292963349s Added
+2026/02/09 16:08:17 logger.go:23: EventDestructor Called
+2026/02/09 16:08:21 logger.go:23: Event with ID: 35 Duration: 1m0.316143022s Added
+2026/02/09 16:08:29 logger.go:23: EventDestructor Called
+2026/02/09 16:08:30 logger.go:23: Event with ID: 36 Duration: 2m7.292454094s Added
+2026/02/09 16:08:38 logger.go:23: Event with ID: 37 Duration: 2m22.359325789s Added
+2026/02/09 16:08:48 logger.go:23: Event with ID: 38 Duration: 2m41.294005623s Added
+2026/02/09 16:08:52 logger.go:23: EventDestructor Called
+2026/02/09 16:08:52 logger.go:23: EventDestructor Called
+2026/02/09 16:08:58 logger.go:23: Event with ID: 39 Duration: 2m54.635158761s Added
+2026/02/09 16:09:02 logger.go:23: EventDestructor Called
+2026/02/09 16:09:05 logger.go:23: Event with ID: 40 Duration: 25.952270837s Added
+2026/02/09 16:09:10 logger.go:23: EventDestructor Called
+2026/02/09 16:09:15 logger.go:23: Event with ID: 41 Duration: 46.365729623s Added
+2026/02/09 16:09:16 logger.go:23: EventDestructor Called
+2026/02/09 16:09:24 logger.go:23: EventDestructor Called
+2026/02/09 16:09:25 logger.go:23: Event with ID: 42 Duration: 2m32.086856527s Added
+2026/02/09 16:09:31 logger.go:23: EventDestructor Called
+2026/02/09 16:09:33 logger.go:23: Event with ID: 43 Duration: 1m34.680171054s Added
+2026/02/09 16:09:39 logger.go:23: EventDestructor Called
+2026/02/09 16:09:43 logger.go:23: Event with ID: 44 Duration: 1m13.449172308s Added
+2026/02/09 16:09:53 logger.go:23: Event with ID: 45 Duration: 2m40.77102086s Added
+2026/02/09 16:09:59 logger.go:23: EventDestructor Called
+2026/02/09 16:10:03 logger.go:23: Event with ID: 46 Duration: 1m22.737726662s Added
+2026/02/09 16:10:05 logger.go:23: EventDestructor Called
+2026/02/09 16:10:10 logger.go:23: Event with ID: 47 Duration: 2m41.833965851s Added
+2026/02/09 16:10:17 logger.go:23: EventDestructor Called
+2026/02/09 16:10:20 logger.go:23: Event with ID: 48 Duration: 2m41.037035207s Added
+2026/02/09 16:10:28 logger.go:23: EventDestructor Called
+2026/02/09 16:10:30 logger.go:23: Event with ID: 49 Duration: 2m25.218439113s Added
+2026/02/09 16:10:38 logger.go:23: Event with ID: 50 Duration: 2.863950857s Added
+2026/02/09 16:10:41 logger.go:23: EventDestructor Called
+2026/02/09 16:10:48 logger.go:23: Event with ID: 51 Duration: 2m1.229710098s Added
+2026/02/09 16:10:50 logger.go:23: EventDestructor Called
+2026/02/09 16:10:51 logger.go:23: EventDestructor Called
+2026/02/09 16:10:58 logger.go:23: Event with ID: 52 Duration: 16.414905783s Added
+2026/02/09 16:11:03 logger.go:23: EventDestructor Called
+2026/02/09 16:11:06 logger.go:23: Event with ID: 53 Duration: 2m43.333271668s Added
+2026/02/09 16:11:12 logger.go:23: EventDestructor Called
+2026/02/09 16:11:16 logger.go:23: Event with ID: 54 Duration: 2m51.158935717s Added
+2026/02/09 16:11:17 logger.go:23: EventDestructor Called
+2026/02/09 16:11:18 logger.go:23: EventDestructor Called
+2026/02/09 16:11:26 logger.go:23: Event with ID: 55 Duration: 39.570294731s Added
+2026/02/09 16:11:33 logger.go:23: Event with ID: 56 Duration: 1m12.916591138s Added
+2026/02/09 16:11:38 logger.go:23: EventDestructor Called
+2026/02/09 16:11:43 logger.go:23: Event with ID: 57 Duration: 34.343390989s Added
+2026/02/09 16:11:45 logger.go:23: EventDestructor Called
+2026/02/09 16:11:53 logger.go:23: Event with ID: 58 Duration: 2m5.571084247s Added
+2026/02/09 16:12:03 logger.go:23: EventDestructor Called
+2026/02/09 16:12:03 logger.go:23: Event with ID: 59 Duration: 2m30.726516982s Added
+2026/02/09 16:12:10 logger.go:23: Event with ID: 60 Duration: 2m51.808558009s Added
+2026/02/09 16:12:15 logger.go:23: EventDestructor Called
+2026/02/09 16:12:20 logger.go:23: Event with ID: 61 Duration: 49.1892575s Added
+2026/02/09 16:12:21 logger.go:23: EventDestructor Called
+2026/02/09 16:12:30 logger.go:23: Event with ID: 62 Duration: 1m47.498213729s Added
+2026/02/09 16:12:40 logger.go:23: Event with ID: 63 Duration: 2m0.5764745s Added
+2026/02/09 16:12:42 logger.go:23: EventDestructor Called
+2026/02/09 16:12:42 logger.go:23: EventDestructor Called
+2026/02/09 16:12:43 logger.go:23: EventDestructor Called
+2026/02/09 16:12:46 logger.go:23: EventDestructor Called
+2026/02/09 16:12:47 logger.go:23: Event with ID: 64 Duration: 2m1.193883664s Added
+2026/02/09 16:12:48 logger.go:23: EventDestructor Called
+2026/02/09 16:12:57 logger.go:23: Event with ID: 65 Duration: 27.591412282s Added
+2026/02/09 16:13:06 logger.go:23: EventDestructor Called
+2026/02/09 16:13:07 logger.go:23: Event with ID: 66 Duration: 17.190904293s Added
+2026/02/09 16:13:17 logger.go:23: Event with ID: 67 Duration: 1m18.303697092s Added
+2026/02/09 16:13:21 logger.go:23: EventDestructor Called
+2026/02/09 16:13:22 logger.go:23: EventDestructor Called
+2026/02/09 16:13:24 logger.go:23: Event with ID: 68 Duration: 2m15.287210399s Added
+2026/02/09 16:13:34 logger.go:23: Event with ID: 69 Duration: 1m35.861034194s Added
+2026/02/09 16:13:38 logger.go:23: EventDestructor Called
+2026/02/09 16:13:44 logger.go:23: Event with ID: 70 Duration: 2m40.240489804s Added
+2026/02/09 16:13:47 logger.go:23: EventDestructor Called
+2026/02/09 16:13:52 logger.go:23: Event with ID: 71 Duration: 33.049906276s Added
+2026/02/09 16:13:53 logger.go:23: EventDestructor Called
+2026/02/09 16:14:02 logger.go:23: Event with ID: 72 Duration: 30.69800877s Added
+2026/02/09 16:14:09 logger.go:23: EventDestructor Called
+2026/02/09 16:14:12 logger.go:23: Event with ID: 73 Duration: 2m52.042182097s Added
+2026/02/09 16:14:19 logger.go:23: Event with ID: 74 Duration: 20.249787597s Added
+2026/02/09 16:14:20 logger.go:23: EventDestructor Called
+2026/02/09 16:14:22 logger.go:23: EventDestructor Called
+2026/02/09 16:14:28 logger.go:23: EventDestructor Called
+2026/02/09 16:14:29 logger.go:23: Event with ID: 75 Duration: 1m58.379023494s Added
+2026/02/09 16:14:30 logger.go:23: EventDestructor Called
+2026/02/09 16:14:30 logger.go:23: EventDestructor Called
+2026/02/09 16:14:39 logger.go:23: Event with ID: 76 Duration: 2m38.93696629s Added
+2026/02/09 16:14:40 logger.go:23: EventDestructor Called
+2026/02/09 16:14:40 logger.go:23: EventDestructor Called
+2026/02/09 16:14:47 logger.go:23: Event with ID: 77 Duration: 32.35365216s Added
+2026/02/09 16:14:49 logger.go:23: EventDestructor Called
+2026/02/09 16:14:57 logger.go:23: Event with ID: 78 Duration: 20.23203344s Added
+2026/02/09 16:15:03 logger.go:23: EventDestructor Called
+2026/02/09 16:15:07 logger.go:23: Event with ID: 79 Duration: 51.190529123s Added
+2026/02/09 16:15:17 logger.go:23: IDs exhausted !
+2026/02/09 16:15:17 logger.go:23: Event with ID: 0 Duration: 1m57.603886832s Added
+2026/02/09 16:15:17 logger.go:23: EventDestructor Called
+2026/02/09 16:15:17 logger.go:23: EventDestructor Called
+2026/02/09 16:15:24 logger.go:23: IDs exhausted !
+2026/02/09 16:15:24 logger.go:23: Event with ID: 0 Duration: 8.073013864s Added
+2026/02/09 16:15:30 logger.go:23: EventDestructor Called
+2026/02/09 16:15:32 logger.go:23: EventDestructor Called
+2026/02/09 16:15:34 logger.go:23: IDs exhausted !
+2026/02/09 16:15:34 logger.go:23: Event with ID: 0 Duration: 2m37.318451558s Added
+2026/02/09 16:15:44 logger.go:23: IDs exhausted !
+2026/02/09 16:15:44 logger.go:23: Event with ID: 0 Duration: 12.725153943s Added
+2026/02/09 16:15:52 logger.go:23: IDs exhausted !
+2026/02/09 16:15:52 logger.go:23: Event with ID: 0 Duration: 51.422644474s Added
+2026/02/09 16:15:53 logger.go:23: EventDestructor Called
+2026/02/09 16:15:55 logger.go:23: EventDestructor Called
+2026/02/09 16:16:02 logger.go:23: IDs exhausted !
+2026/02/09 16:16:02 logger.go:23: Event with ID: 0 Duration: 1.786112786s Added
+2026/02/09 16:16:04 logger.go:23: EventDestructor Called
+2026/02/09 16:16:12 logger.go:23: IDs exhausted !
+2026/02/09 16:16:12 logger.go:23: Event with ID: 0 Duration: 2m54.267542276s Added
+2026/02/09 16:16:12 logger.go:23: EventDestructor Called
+2026/02/09 16:16:18 logger.go:23: EventDestructor Called
+2026/02/09 16:16:19 logger.go:23: IDs exhausted !
+2026/02/09 16:16:19 logger.go:23: Event with ID: 0 Duration: 1m33.299928276s Added
+2026/02/09 16:16:29 logger.go:23: IDs exhausted !
+2026/02/09 16:16:29 logger.go:23: Event with ID: 0 Duration: 1m16.606958928s Added
+2026/02/09 16:16:39 logger.go:23: IDs exhausted !
+2026/02/09 16:16:39 logger.go:23: Event with ID: 0 Duration: 1m45.968793418s Added
+2026/02/09 16:16:41 logger.go:23: EventDestructor Called
+2026/02/09 16:16:47 logger.go:23: IDs exhausted !
+2026/02/09 16:16:47 logger.go:23: Event with ID: 0 Duration: 2m47.687417092s Added
+2026/02/09 16:16:49 logger.go:23: EventDestructor Called
+2026/02/09 16:16:57 logger.go:23: IDs exhausted !
+2026/02/09 16:16:57 logger.go:23: Event with ID: 0 Duration: 2m53.908034784s Added
+2026/02/09 16:17:04 logger.go:23: EventDestructor Called
+2026/02/09 16:17:06 logger.go:23: EventDestructor Called
+2026/02/09 16:17:07 logger.go:23: IDs exhausted !
+2026/02/09 16:17:07 logger.go:23: Event with ID: 0 Duration: 1m36.788566841s Added
+2026/02/09 16:17:17 logger.go:23: IDs exhausted !
+2026/02/09 16:17:17 logger.go:23: Event with ID: 0 Duration: 11.537431348s Added
+2026/02/09 16:17:24 logger.go:23: IDs exhausted !
+2026/02/09 16:17:24 logger.go:23: Event with ID: 0 Duration: 25.634583819s Added
+2026/02/09 16:17:26 logger.go:23: EventDestructor Called
+2026/02/09 16:17:34 logger.go:23: IDs exhausted !
+2026/02/09 16:17:34 logger.go:23: Event with ID: 0 Duration: 2m37.71503671s Added
+2026/02/09 16:17:41 logger.go:23: EventDestructor Called
+2026/02/09 16:17:44 logger.go:23: IDs exhausted !
+2026/02/09 16:17:44 logger.go:23: Event with ID: 0 Duration: 1m25.049976017s Added
+2026/02/09 16:17:45 logger.go:23: EventDestructor Called
+2026/02/09 16:17:48 logger.go:23: EventDestructor Called
+2026/02/09 16:17:52 logger.go:23: IDs exhausted !
+2026/02/09 16:17:52 logger.go:23: Event with ID: 0 Duration: 1m42.805864456s Added
+2026/02/09 16:17:59 logger.go:23: EventDestructor Called
+2026/02/09 16:18:02 logger.go:23: IDs exhausted !
+2026/02/09 16:18:02 logger.go:23: Event with ID: 0 Duration: 1m3.524955162s Added
+2026/02/09 16:18:07 logger.go:23: EventDisplayer called
+2026/02/09 16:18:07 logger.go:23: EventDisplayer End
+2026/02/09 16:18:12 logger.go:23: IDs exhausted !
+2026/02/09 16:18:12 logger.go:23: Event with ID: 0 Duration: 35.371765411s Added
+2026/02/09 16:18:16 logger.go:23: EventDestructor Called
+2026/02/09 16:18:20 logger.go:23: IDs exhausted !
+2026/02/09 16:18:20 logger.go:23: Event with ID: 0 Duration: 2m22.964220862s Added
+2026/02/09 16:18:30 logger.go:23: IDs exhausted !
+2026/02/09 16:18:30 logger.go:23: Event with ID: 0 Duration: 1m45.902913263s Added
+2026/02/09 16:18:36 logger.go:23: EventDestructor Called
+2026/02/09 16:18:40 logger.go:23: IDs exhausted !
+2026/02/09 16:18:40 logger.go:23: Event with ID: 0 Duration: 24.166937905s Added
+2026/02/09 16:18:45 logger.go:23: EventDestructor Called
+2026/02/09 16:18:47 logger.go:23: IDs exhausted !
+2026/02/09 16:18:47 logger.go:23: Event with ID: 0 Duration: 2m30.413678431s Added
+2026/02/09 16:18:51 logger.go:23: EventDestructor Called
+2026/02/09 16:18:57 logger.go:23: IDs exhausted !
+2026/02/09 16:18:57 logger.go:23: Event with ID: 0 Duration: 2m10.553527447s Added
+2026/02/09 16:19:00 logger.go:23: EventDestructor Called
+2026/02/09 16:19:01 logger.go:23: EventDestructor Called
+2026/02/09 16:19:02 logger.go:23: EventDestructor Called
+2026/02/09 16:19:07 logger.go:23: IDs exhausted !
+2026/02/09 16:19:07 logger.go:23: Event with ID: 0 Duration: 2m5.330354207s Added
+2026/02/09 16:19:14 logger.go:23: IDs exhausted !
+2026/02/09 16:19:14 logger.go:23: Event with ID: 0 Duration: 2m40.073037765s Added
+2026/02/09 16:19:22 logger.go:23: EventDestructor Called
+2026/02/09 16:19:25 logger.go:23: IDs exhausted !
+2026/02/09 16:19:25 logger.go:23: Event with ID: 0 Duration: 52.624740583s Added
+2026/02/09 16:19:27 logger.go:23: EventDestructor Called
+2026/02/09 16:19:34 logger.go:23: IDs exhausted !
+2026/02/09 16:19:34 logger.go:23: Event with ID: 0 Duration: 1m43.347863571s Added
+2026/02/09 16:19:38 logger.go:23: EventDestructor Called
+2026/02/09 16:19:45 logger.go:23: IDs exhausted !
+2026/02/09 16:19:45 logger.go:23: Event with ID: 0 Duration: 4.267343295s Added
+2026/02/09 16:19:46 logger.go:23: EventDestructor Called
+2026/02/09 16:19:52 logger.go:23: IDs exhausted !
+2026/02/09 16:19:52 logger.go:23: Event with ID: 0 Duration: 21.471792857s Added
+2026/02/09 16:20:00 logger.go:23: EventDestructor Called
+2026/02/09 16:20:02 logger.go:23: IDs exhausted !
+2026/02/09 16:20:02 logger.go:23: Event with ID: 0 Duration: 1m31.454126202s Added
+2026/02/09 16:20:08 logger.go:23: EventDestructor Called
+2026/02/09 16:20:12 logger.go:23: IDs exhausted !
+2026/02/09 16:20:12 logger.go:23: Event with ID: 0 Duration: 1m22.057589525s Added
+2026/02/09 16:20:14 logger.go:23: EventDestructor Called
+2026/02/09 16:20:15 logger.go:23: EventDestructor Called
+2026/02/09 16:20:19 logger.go:23: IDs exhausted !
+2026/02/09 16:20:19 logger.go:23: Event with ID: 0 Duration: 1m47.53856808s Added
+2026/02/09 16:20:29 logger.go:23: IDs exhausted !
+2026/02/09 16:20:29 logger.go:23: Event with ID: 0 Duration: 1m29.855420577s Added
+2026/02/09 16:20:32 logger.go:23: EventDestructor Called
+2026/02/09 16:20:39 logger.go:23: IDs exhausted !
+2026/02/09 16:20:39 logger.go:23: Event with ID: 0 Duration: 2m1.197755659s Added
+2026/02/09 16:20:47 logger.go:23: IDs exhausted !
+2026/02/09 16:20:47 logger.go:23: Event with ID: 0 Duration: 1m53.625833446s Added
+2026/02/09 16:20:57 logger.go:23: IDs exhausted !
+2026/02/09 16:20:57 logger.go:23: Event with ID: 0 Duration: 1m35.064929852s Added
+2026/02/09 16:20:58 logger.go:23: EventDestructor Called
+2026/02/09 16:21:02 logger.go:23: EventDestructor Called
+2026/02/09 16:21:07 logger.go:23: IDs exhausted !
+2026/02/09 16:21:07 logger.go:23: Event with ID: 0 Duration: 2m56.560869201s Added
+2026/02/09 16:21:07 logger.go:23: EventDestructor Called
+2026/02/09 16:21:10 logger.go:23: EventDestructor Called
+2026/02/09 16:21:14 logger.go:23: IDs exhausted !
+2026/02/09 16:21:14 logger.go:23: Event with ID: 0 Duration: 54.752356663s Added
+2026/02/09 16:21:24 logger.go:23: IDs exhausted !
+2026/02/09 16:21:24 logger.go:23: Event with ID: 0 Duration: 6.907039262s Added
+2026/02/09 16:21:26 logger.go:23: EventDestructor Called
+2026/02/09 16:21:27 logger.go:23: EventDestructor Called
+2026/02/09 16:21:31 logger.go:23: EventDestructor Called
+2026/02/09 16:21:34 logger.go:23: IDs exhausted !
+2026/02/09 16:21:34 logger.go:23: Event with ID: 0 Duration: 2m28.562458673s Added
+2026/02/09 16:21:44 logger.go:23: IDs exhausted !
+2026/02/09 16:21:44 logger.go:23: Event with ID: 0 Duration: 2m1.763319476s Added
+2026/02/09 16:21:45 logger.go:23: EventDestructor Called
+2026/02/09 16:21:52 logger.go:23: EventDestructor Called
+2026/02/09 16:21:52 logger.go:23: IDs exhausted !
+2026/02/09 16:21:52 logger.go:23: Event with ID: 0 Duration: 2m11.703971981s Added
+2026/02/09 16:22:00 logger.go:23: EventDestructor Called
+2026/02/09 16:22:02 logger.go:23: IDs exhausted !
+2026/02/09 16:22:02 logger.go:23: Event with ID: 0 Duration: 2m37.528719879s Added
+2026/02/09 16:22:07 logger.go:23: EventDestructor Called
+2026/02/09 16:22:12 logger.go:23: IDs exhausted !
+2026/02/09 16:22:12 logger.go:23: Event with ID: 0 Duration: 1m36.876847695s Added
+2026/02/09 16:22:19 logger.go:23: IDs exhausted !
+2026/02/09 16:22:19 logger.go:23: Event with ID: 0 Duration: 1m58.236283352s Added
+2026/02/09 16:22:25 logger.go:23: EventDestructor Called
+2026/02/09 16:22:29 logger.go:23: IDs exhausted !
+2026/02/09 16:22:29 logger.go:23: Event with ID: 0 Duration: 2m33.458551759s Added
+2026/02/09 16:22:31 logger.go:23: EventDestructor Called
+2026/02/09 16:22:33 logger.go:23: EventDestructor Called
+2026/02/09 16:22:39 logger.go:23: IDs exhausted !
+2026/02/09 16:22:39 logger.go:23: Event with ID: 0 Duration: 1m38.754412838s Added
+2026/02/09 16:22:47 logger.go:23: IDs exhausted !
+2026/02/09 16:22:47 logger.go:23: Event with ID: 0 Duration: 9.452631555s Added
+2026/02/09 16:22:56 logger.go:23: EventDestructor Called
+2026/02/09 16:22:57 logger.go:23: IDs exhausted !
+2026/02/09 16:22:57 logger.go:23: Event with ID: 0 Duration: 1m56.825206518s Added
+2026/02/09 16:23:07 logger.go:23: IDs exhausted !
+2026/02/09 16:23:07 logger.go:23: Event with ID: 0 Duration: 2m13.386918926s Added
+2026/02/09 16:23:15 logger.go:23: IDs exhausted !
+2026/02/09 16:23:15 logger.go:23: Event with ID: 0 Duration: 2m34.471119746s Added
+2026/02/09 16:23:25 logger.go:23: IDs exhausted !
+2026/02/09 16:23:25 logger.go:23: Event with ID: 0 Duration: 1m26.854869733s Added
+2026/02/09 16:23:35 logger.go:23: IDs exhausted !
+2026/02/09 16:23:35 logger.go:23: Event with ID: 0 Duration: 2m19.214234107s Added
+2026/02/09 16:23:36 logger.go:23: EventDestructor Called
+2026/02/09 16:23:41 logger.go:23: EventDestructor Called
+2026/02/09 16:23:45 logger.go:23: IDs exhausted !
+2026/02/09 16:23:45 logger.go:23: Event with ID: 0 Duration: 2m47.680027757s Added
+2026/02/09 16:23:48 logger.go:23: EventDestructor Called
+2026/02/09 16:23:50 logger.go:23: EventDestructor Called
+2026/02/09 16:23:52 logger.go:23: IDs exhausted !
+2026/02/09 16:23:52 logger.go:23: Event with ID: 0 Duration: 1m32.407126389s Added
+2026/02/09 16:23:54 logger.go:23: EventDestructor Called
+2026/02/09 16:24:02 logger.go:23: IDs exhausted !
+2026/02/09 16:24:02 logger.go:23: Event with ID: 0 Duration: 2m30.481878881s Added
+2026/02/09 16:24:10 logger.go:23: EventDestructor Called
+2026/02/09 16:24:11 logger.go:23: EventDestructor Called
+2026/02/09 16:24:12 logger.go:23: IDs exhausted !
+2026/02/09 16:24:12 logger.go:23: Event with ID: 0 Duration: 53.813453213s Added
+2026/02/09 16:24:19 logger.go:23: IDs exhausted !
+2026/02/09 16:24:19 logger.go:23: Event with ID: 0 Duration: 47.322660013s Added
+2026/02/09 16:24:27 logger.go:23: EventDestructor Called
+2026/02/09 16:24:29 logger.go:23: IDs exhausted !
+2026/02/09 16:24:29 logger.go:23: Event with ID: 0 Duration: 2m47.674989027s Added
+2026/02/09 16:24:39 logger.go:23: IDs exhausted !
+2026/02/09 16:24:39 logger.go:23: Event with ID: 0 Duration: 38.088527168s Added
+2026/02/09 16:24:44 logger.go:23: EventDestructor Called
+2026/02/09 16:24:44 logger.go:23: EventDestructor Called
+2026/02/09 16:24:47 logger.go:23: IDs exhausted !
+2026/02/09 16:24:47 logger.go:23: Event with ID: 0 Duration: 21.623960101s Added
+2026/02/09 16:24:50 logger.go:23: EventDestructor Called
+2026/02/09 16:24:57 logger.go:23: IDs exhausted !
+2026/02/09 16:24:57 logger.go:23: Event with ID: 0 Duration: 2m21.347802393s Added
+2026/02/09 16:25:01 logger.go:23: EventDestructor Called
+2026/02/09 16:25:04 logger.go:23: EventDestructor Called
+2026/02/09 16:25:07 logger.go:23: IDs exhausted !
+2026/02/09 16:25:07 logger.go:23: Event with ID: 0 Duration: 2m19.941240367s Added
+2026/02/09 16:25:09 logger.go:23: EventDestructor Called
+2026/02/09 16:25:10 logger.go:23: EventDestructor Called
+2026/02/09 16:25:15 logger.go:23: EventDestructor Called
+2026/02/09 16:25:14 logger.go:23: IDs exhausted !
+2026/02/09 16:25:14 logger.go:23: Event with ID: 0 Duration: 8.454812503s Added
+2026/02/09 16:25:17 logger.go:23: EventDestructor Called
+2026/02/09 16:25:23 logger.go:23: EventDestructor Called
+2026/02/09 16:25:24 logger.go:23: IDs exhausted !
+2026/02/09 16:25:24 logger.go:23: Event with ID: 0 Duration: 1m8.583945705s Added
+2026/02/09 16:25:54 logger.go:23: Event Generator Fired !
+2026/02/09 16:25:54 logger.go:23: EventConsumer Fired!
+2026/02/09 16:25:57 logger.go:23: SignUp Called
+2026/02/09 16:26:04 logger.go:23: Event with ID: 0 Duration: 2m2.837080902s Added
+2026/02/09 16:26:14 logger.go:23: Event with ID: 1 Duration: 1m20.024941506s Added
+2026/02/09 16:26:16 logger.go:23: User Added to DB
+2026/02/09 16:26:21 logger.go:23: Event with ID: 2 Duration: 2m5.931759403s Added
+2026/02/09 16:26:23 logger.go:23: EventDisplayer called
+2026/02/09 16:26:23 logger.go:23: EventDisplayer End
+2026/02/09 16:26:31 logger.go:23: Event with ID: 3 Duration: 2m15.131093111s Added
+2026/02/09 16:26:33 logger.go:23: EventDisplayer called
+2026/02/09 16:26:33 logger.go:23: EventDisplayer End
+2026/02/09 16:26:41 logger.go:23: Event with ID: 4 Duration: 2m42.294058404s Added
+2026/02/09 16:26:42 logger.go:23: getEventFromDB called with id:  2
+2026/02/09 16:26:42 logger.go:23: getEventFromDB &{2   10   {{} {0 0}} map[] 2m5.931759403s 0xc000136850} true
+2026/02/09 16:26:42 logger.go:23: bookEvent  true
+2026/02/09 16:26:42 logger.go:23: bookEvent  true 
+2026/02/09 16:26:49 logger.go:23: Event with ID: 5 Duration: 1m52.676168356s Added
+2026/02/09 16:26:55 logger.go:23: EventDisplayer called
+2026/02/09 16:26:55 logger.go:23: EventDisplayer End
+2026/02/09 16:26:59 logger.go:23: Event with ID: 6 Duration: 2m31.824614158s Added
+2026/02/09 16:27:09 logger.go:23: Event with ID: 7 Duration: 1m3.233218593s Added
+2026/02/09 16:27:16 logger.go:23: Event with ID: 8 Duration: 21.142367952s Added

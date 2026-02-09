@@ -1,0 +1,17 @@
+// Design for booking app
+
+//signIn / signUp
+//List of option
+  ->register for Event
+  ->Cancel Registeration
+  ->See all events
+  ->Exit --> back to signIn /signUp
+  
+// Event Manager threads 
+   -->Event organiser
+   -->Event Closer
+
+// User threads
+   status checking 
+   ticket booking 
+   ticket cancelling 
